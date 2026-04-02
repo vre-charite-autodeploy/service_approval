@@ -5,3 +5,4 @@ requests==2.24.0
 fastapi_sqlalchemy==0.2.1
 psycopg2==2.8.6
 python-json-logger==0.1.11
+git+https://github.com/vre-charite-autodeploy/service_common.git@main
